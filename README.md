@@ -85,7 +85,7 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 - [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. A research project with Daniel Planötscher.
 - [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from, who makes them and how to make them last. In three languages.
 
-**With Daniel Planötscher**
+**unibz research projects** (Sebastiano Druda & Daniel Planötscher)
 
 - [software-factory-core](https://github.com/SebastianoDruda/software-factory-core): kobble, an AI software factory for small product teams, which goes from an idea to a working prototype and a pull request.
 - [nido](https://github.com/SebastianoDruda/nido): AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype.
