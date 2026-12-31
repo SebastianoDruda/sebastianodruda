@@ -56,7 +56,7 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 **E-commerce**
 
 - [automazioni-sicurezza](https://automazioni-sicurezza.com): an online store for automation and security.<br>
-  Gates, alarms and video surveillance, for installers and homes.
+  Gate motors, remotes, alarms and video surveillance, shipped across Italy.
 - [aladino-store](https://aladinostore.eu): an online store for branded products.<br>
   Well-known brands at fair prices.
 
