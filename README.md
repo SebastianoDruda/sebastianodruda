@@ -96,17 +96,20 @@ Summaries of all three are on [my website](https://www.sebastianodruda.it/resear
 - [coval](https://coval.sebastianodruda.it): business software that a small company builds, and reshapes, by talking to an AI.
 - [nido](https://github.com/SebastianoDruda/nido): AI colleagues for a small company, each with a name, a job and an app. Early prototype.
 
+**Research: unibz, with Xiaofeng Wang**
+
+- [last-tuesday](https://last-tuesday-staging.kspgroup.workers.dev): a pixel-art town game that teaches you to interview customers.
+- [storyframe](https://xiao.sebastianodruda.it): an AI coach that helps teams find a problem worth solving before they build.
+
 **Personal: studies and side projects**
 
 - [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a table whose column formats are set by hand or suggested by an LLM.
 - [sebastiano-druda](https://www.sebastianodruda.it): my website, with my portfolio, research and writing.
-- [storyframe](https://xiao.sebastianodruda.it): an AI coach that helps teams find a problem worth solving before they build.
 - [bügrü](https://bugru.sebastianodruda.it): comics and quizzes that teach children where their clothes come from.
 
 **Staging: games and new apps**
 
 - [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game where every right answer draws the next leg of your route.
-- [last-tuesday](https://last-tuesday-staging.kspgroup.workers.dev): a pixel-art town game that teaches you to interview customers.
 - [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): encrypted letters, typed on 24 typewriters and opened on the day you choose.
 - [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally in the browser: real roads, 73 cars and friends one link away.
 - [edilizia](https://edilizia-staging.kspgroup.workers.dev): sites, quotes, crews and costs of a small construction company in one place.
