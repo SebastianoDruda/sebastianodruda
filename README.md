@@ -46,82 +46,56 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 **csi srl**
 
-- [csi-bastione-san-gallo](https://bastionesangallo.csisrl.online): a timelapse of the works at the Bastione Sangallo.<br>
-  Two cameras record the site, and each month is published on its own.
-- [csi-catalogue](https://catalogue.csisrl.online): a reserved area for catalogues and product sheets.<br>
-  It also prepares the listings for WooCommerce, eBay and ManoMano.
-- [csi](https://www.csisrl.online): the company website.<br>
-  Who csi srl is, what it does and how to get in touch.
+- [csi-bastione-san-gallo](https://bastionesangallo.csisrl.online): a timelapse of the works at the Bastione Sangallo, recorded by two cameras and published month by month on its own.
+- [csi-catalogue](https://catalogue.csisrl.online): a reserved area for catalogues and product sheets, which also prepares the listings for WooCommerce, eBay and ManoMano.
+- [csi](https://www.csisrl.online): the website of csi srl, a B2B distributor of gate automation, video surveillance, intrusion and fire detection, with technical support for installers.
 
 **E-commerce**
 
-- [automazioni-sicurezza](https://automazioni-sicurezza.com): an online store for automation and security.<br>
-  Gate motors, remotes, alarms and video surveillance, shipped across Italy.
-- [aladino-store](https://aladinostore.eu): an online store for branded products.<br>
-  Well-known brands at fair prices.
+- [automazioni-sicurezza](https://automazioni-sicurezza.com): an online store for automation and security: gate motors, remotes, alarms and video surveillance, shipped across Italy.
+- [aladino-store](https://aladinostore.eu): an online store with over 70,000 products for home, kitchen, garden, sport, technology and free time, with dedicated support.
 
 **linea impianti srl**
 
-- [linea-impianti-preventivi](https://preventivi.lineaimpiantisrl.com): an internal tool for quotes.<br>
-  It keeps clients and the price list together, and makes PDF and Excel documents.
-- [linea-impianti-rapportini](https://rapportini.lineaimpiantisrl.com): an internal app for work reports.<br>
-  The team fills them in on site, from the phone too, then exports them.
-- [linea-impianti](https://lineaimpiantisrl.com): the company website.<br>
-  Electrical systems, solar power, alarms and home automation in Pesaro.
+- [linea-impianti-preventivi](https://preventivi.lineaimpiantisrl.com): an internal tool for quotes, which keeps clients and the price list together and makes PDF and Excel documents.
+- [linea-impianti-rapportini](https://rapportini.lineaimpiantisrl.com): an internal app for work reports, which the team fills in on site, from the phone too, then manages and exports.
+- [linea-impianti](https://lineaimpiantisrl.com): the website of linea impianti srl, from Pesaro: over 30 years of electrical systems, solar power, alarms, video surveillance and home automation.
 
 **Websites**
 
-- [vuesse-infissi](https://vuesseinfissi.it): the website of a window maker from Fermignano.<br>
-  Made-to-measure windows in wood and wood-aluminium.
-- [pisaurum-basket](https://www.pisaurumbasket.it): the website of a basketball team.<br>
-  The home of Pisaurum, from Pesaro.
+- [pisaurum-basket](https://www.pisaurumbasket.it): the website of Pisaurum, a basketball team from Pesaro.
+- [vuesse-infissi](https://vuesseinfissi.it): the website of a window maker from Fermignano, with over 60 years of made-to-measure windows, doors and shutters in wood and wood-aluminium.
 
 **Companies and products**
 
-- [bundyclock](https://bundyclock.it): time and attendance for small businesses.<br>
-  One tap to clock in, even offline, and exports ready for payroll.
-- [fiscobud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses.<br>
-  It is now in validation.
-- [brop](https://brop.it): custom software and AI for businesses.<br>
-  Phone agents, chatbots and automated workflows.
+- [bundyclock](https://bundyclock.it): time and attendance for small businesses: one tap to clock in, even offline, corrections that are approved and tracked, and exports ready for payroll.
+- [fiscobud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses, which connects clients, quotes, work, payments and invoices. Now in validation, not yet on sale.
+- [brop](https://brop.it): custom software and AI for businesses: phone agents that answer calls, chatbots, automated workflows and system integrations, starting from a free consultation.
 
 **Apps**
 
-- [pieno](https://pieno.sebastianodruda.it): fuel prices across Europe on a map, from official open data.<br>
-  Find the cheapest station nearby or along a route, and get an alert when a price drops.
-- [atmos](https://atmos.sebastianodruda.it): an immersive weather explorer for iPhone, iPad and desktop.<br>
-  A full-screen 3D globe with live forecasts, radar, wind and snow on the real terrain.
+- [pieno](https://pieno.sebastianodruda.it): fuel prices across Europe on a map, from official open data. Find the cheapest station nearby or along a route, and get an alert when a price drops.
+- [atmos](https://atmos.sebastianodruda.it): an immersive weather explorer for iPhone, iPad and desktop: a full-screen 3D globe with live forecasts, radar, wind and snow on the real terrain.
 
 **Personal and research**
 
-- [coval](https://coval.sebastianodruda.it): business software built for each small business, in a conversation with an AI.<br>
-  It starts from ready-made apps and changes when you ask. Research with Daniel Planötscher.
-- [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data.<br>
-  Column formatters are chosen by configuration or suggested by an LLM.
-- [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea.<br>
-  It helps them frame a problem worth solving and tell one real time it happened.
-- [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes for children aged 6–10.<br>
-  They discover where their clothes come from.
-- [sebastiano-druda](https://www.sebastianodruda.it): my personal website.<br>
-  Portfolio, research and writing.
+- [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data, with column formatters chosen by configuration or suggested by an LLM.
+- [sebastiano-druda](https://www.sebastianodruda.it): my personal website, with my portfolio, my research and what I write about the things I learn along the way.
+- [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea. It helps them frame a problem worth solving, then tell the story of one real time it happened.
+- [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. A research project with Daniel Planötscher.
+- [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from, who makes them and how to make them last. In three languages.
 
 **In staging**
 
-- [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser, on real roads from OpenStreetMap.<br>
-  Choose among 73 cars, set the weather and race your friends with one link.
-- [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): letters written on one of 24 typewriters.<br>
-  Seal yours, choose the day it opens and send the link. Encrypted in the browser.
-- [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies.<br>
-  Sites, quotes, crews, work reports, costs and deadlines in one place.
-- [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map.<br>
-  Every right answer draws the next leg of your route and fills your atlas.
-- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for vehicles (sign-in required).<br>
-  Services, parts, deadlines and refuelling.
+- [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map, where every right answer draws the next leg of your route and fills your atlas.
+- [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): letters written on one of 24 typewriters. Seal yours, choose the day it opens and send the link. Encrypted in the browser, no account.
+- [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser, on real roads from OpenStreetMap. Choose among 73 cars, set the weather and race your friends with one link.
+- [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies, with sites, quotes, crews, work reports, costs and deadlines in one place.
+- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for your vehicles, with services, parts, deadlines and refuelling in one place, made for the phone. Sign-in required.
 
 **Not online yet**
 
-- last-tuesday: a pixel-art town game that teaches customer interviewing.<br>
-  You ask people about the last real time something happened, not about your idea.
+- last-tuesday: a pixel-art town game that teaches customer interviewing. You ask people about the last real time something happened, not about your idea.
 
 Most of the code behind these projects lives in private repositories.
 
