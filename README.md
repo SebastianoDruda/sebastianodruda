@@ -18,20 +18,27 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 ## Now
 
-- **Sales & Partnerships Manager** at [Brop.it](https://brop.it/): custom software, AI-powered workflows and system integrations for businesses.
-- **Co-Founder & Product Manager** at [FiscoBud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses.
-- **Web Developer & Digital Systems Specialist** at csi srl: B2B and B2C commerce platforms, marketplace integrations and Python automation.
-- **MSc in Software Engineering** at the Free University of Bozen-Bolzano.
+**Work: products, partnerships and commerce**
+
+- **Sales & Partnerships Manager** at [Brop](https://brop.it), since January 2026<br>
+  Custom software, AI workflows and integrations for businesses.
+- **Co-Founder & Product Manager** at [FiscoBud](https://fiscobud.com), since September 2025<br>
+  A platform where Italian freelancers run their work, money and taxes.
+- **Web Developer & Digital Systems Specialist** at [csi srl](https://www.csisrl.online), since September 2021<br>
+  Online stores, marketplaces and the Python tools that keep them up to date.
+
+**Study: master's degree at unibz**
+
+- **MSc in Software Engineering** at the Free University of Bozen-Bolzano, since 2026<br>
+  Software architecture, requirements, testing and DevOps.
 
 ## What I work on
 
-| Area                       | Focus                                                             |
-| -------------------------- | ----------------------------------------------------------------- |
-| Software development       | Web applications, custom solutions and connected digital systems  |
-| AI & process automation    | Python tools, data pipelines and AI-assisted workflows            |
-| Product & innovation       | User research, product strategy and iterative development         |
-| Digital systems & commerce | E-commerce, marketplaces, catalogue, stock and pricing automation |
-| Business & strategy        | Business development, partnerships and financial planning         |
+- **Build:** web applications and custom software, from the interface to the database.
+- **Automate:** Python tools, data pipelines and AI workflows that take over repetitive work.
+- **Create:** products that start from user research and grow by testing with real people.
+- **Connect:** stores, marketplaces, catalogues, stock and prices in one system.
+- **Grow:** business development, partnerships and financial planning.
 
 ## Research
 
