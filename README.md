@@ -80,10 +80,12 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 **Personal and research**
 
 - [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data, with column formatters chosen by configuration or suggested by an LLM.
+- [software-factory-core](https://github.com/SebastianoDruda/software-factory-core): kobble, an AI software factory for small product teams, which goes from an idea to a working prototype and a pull request. With Daniel Planötscher.
 - [sebastiano-druda](https://www.sebastianodruda.it): my personal website, with my portfolio, my research and what I write about the things I learn along the way.
 - [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea. It helps them frame a problem worth solving, then tell the story of one real time it happened.
 - [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. A research project with Daniel Planötscher.
 - [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from, who makes them and how to make them last. In three languages.
+- nido: AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype with Daniel Planötscher.
 
 **In staging**
 
