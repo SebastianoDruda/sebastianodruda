@@ -88,7 +88,7 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 **With Daniel Planötscher**
 
 - [software-factory-core](https://github.com/SebastianoDruda/software-factory-core): kobble, an AI software factory for small product teams, which goes from an idea to a working prototype and a pull request.
-- nido: AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype.
+- [nido](https://github.com/SebastianoDruda/nido): AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype.
 
 **In staging**
 
