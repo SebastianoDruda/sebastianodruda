@@ -82,12 +82,12 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 - [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data, with column formatters chosen by configuration or suggested by an LLM.
 - [sebastiano-druda](https://www.sebastianodruda.it): my personal website, with my portfolio, my research and what I write about the things I learn along the way.
 - [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea. It helps them frame a problem worth solving, then tell the story of one real time it happened.
-- [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. A research project with Daniel Planötscher.
 - [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from, who makes them and how to make them last. In three languages.
 
 **unibz research projects** (Sebastiano Druda & Daniel Planötscher)
 
 - [software-factory-core](https://github.com/SebastianoDruda/software-factory-core): kobble, an AI software factory for small product teams, which goes from an idea to a working prototype and a pull request.
+- [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. You keep shaping it by asking.
 - [nido](https://github.com/SebastianoDruda/nido): AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype.
 
 **In staging**
@@ -97,7 +97,7 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 - [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): letters written on one of 24 typewriters. Seal yours, choose the day it opens and send the link. Encrypted in the browser, no account.
 - [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser, on real roads from OpenStreetMap. Choose among 73 cars, set the weather and race your friends with one link.
 - [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies, with sites, quotes, crews, work reports, costs and deadlines in one place.
-- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for your vehicles, with services, parts, deadlines and refuelling in one place, made for the phone. Sign-in required.
+- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for your vehicles, with services, parts, deadlines and refuelling in one place, made for the phone. With Kevin Mancuso, sign-in required.
 
 Most of the code behind these projects lives in private repositories.
 
