@@ -8,10 +8,6 @@
   </picture>
 </a>
 
-**Software engineer and product builder.** I build software, products and systems, and write about what I learn along the way.
-
-I work where engineering, product thinking and entrepreneurship meet: turning complex problems into intuitive digital experiences, connecting fragmented systems and turning ideas into working products, with a particular focus on AI and intelligent automation.
-
 [Website](https://www.sebastianodruda.it) · [About](https://www.sebastianodruda.it/about/) · [Research](https://www.sebastianodruda.it/research/) · [Writing](https://www.sebastianodruda.it/writing/)
 
 ---
