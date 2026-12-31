@@ -35,12 +35,22 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 ## Research
 
-- **Supporting Problem Exploration in Early-Stage Innovation Projects through Human-AI Collaboration**
-  EASE 2026 · ACM · Glasgow, United Kingdom
-- **Vibe Exploration: Human-AI Collaboration for Problem-Space Exploration in Software Startups**
-  VibeX 2026 · EASE 2026 · ACM
-- **How to Reach Problem-Solution Fit? AI-Powered Build-Measure-Learn Loops**
-  Bachelor's thesis · Free University of Bozen-Bolzano
+**Papers: human-AI collaboration, 2026**
+
+- **Supporting Problem Exploration in Early-Stage Innovation Projects through Human-AI Collaboration**<br>
+  How storytelling with an AI helps new teams understand customers before they build.<br>
+  EASE 2026, ACM, Glasgow · Daniel Planötscher, Sebastiano Druda, Xiaofeng Wang
+- **Vibe Exploration: Human-AI Collaboration for Problem-Space Exploration in Software Startups**<br>
+  How the speed of AI-assisted coding can serve the discovery of real customer problems.<br>
+  VibeX 2026 at EASE 2026, ACM · Daniel Planötscher, Sebastiano Druda
+
+**Thesis: bachelor's degree, 2026**
+
+- **How to Reach Problem-Solution Fit? AI-Powered Build-Measure-Learn Loops**<br>
+  How AI speeds up a startup's learning, and why real users still decide. FiscoBud and Bundyclock as cases.<br>
+  Free University of Bozen-Bolzano · Sebastiano Druda
+
+Summaries of all three are on [my website](https://www.sebastianodruda.it/research/).
 
 ## Projects
 
