@@ -16,9 +16,9 @@
 
 **Work: products, partnerships and commerce**
 
-- **Sales & Partnerships Manager** at [Brop](https://brop.it), since January 2026<br>
+- **Sales & Partnerships Manager** at [brop](https://brop.it), since January 2026<br>
   Custom software, AI workflows and integrations for businesses.
-- **Co-Founder & Product Manager** at [FiscoBud](https://fiscobud.com), since September 2025<br>
+- **Co-Founder & Product Manager** at [fiscobud](https://fiscobud.com), since September 2025<br>
   A platform where Italian freelancers run their work, money and taxes.
 - **Web Developer & Digital Systems Specialist** at [csi srl](https://www.csisrl.online), since September 2021<br>
   Online stores, marketplaces and the Python tools that keep them up to date.
