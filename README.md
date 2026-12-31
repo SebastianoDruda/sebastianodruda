@@ -88,14 +88,11 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 **In staging**
 
 - [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map, where every right answer draws the next leg of your route and fills your atlas.
+- [last-tuesday](https://last-tuesday-staging.kspgroup.workers.dev): a pixel-art town game that teaches customer interviewing. You ask people about the last real time something happened, not about your idea.
 - [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): letters written on one of 24 typewriters. Seal yours, choose the day it opens and send the link. Encrypted in the browser, no account.
 - [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser, on real roads from OpenStreetMap. Choose among 73 cars, set the weather and race your friends with one link.
 - [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies, with sites, quotes, crews, work reports, costs and deadlines in one place.
 - [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for your vehicles, with services, parts, deadlines and refuelling in one place, made for the phone. Sign-in required.
-
-**Not online yet**
-
-- last-tuesday: a pixel-art town game that teaches customer interviewing. You ask people about the last real time something happened, not about your idea.
 
 Most of the code behind these projects lives in private repositories.
 
