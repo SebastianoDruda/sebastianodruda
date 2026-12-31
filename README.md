@@ -46,56 +46,82 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 **csi srl**
 
-- [csi srl](https://www.csisrl.online): the company website.
-- [bastione sangallo](https://bastionesangallo.csisrl.online): timelapse documentation of the works at the Bastione Sangallo, from two cameras, published month by month on its own.
-- [csi catalogue](https://catalogue.csisrl.online): a reserved area for catalogues, product sheets and marketplace listings on WooCommerce, eBay and ManoMano.
+- [csi-bastione-san-gallo](https://bastionesangallo.csisrl.online): a timelapse of the works at the Bastione Sangallo.<br>
+  Two cameras record the site, and each month is published on its own.
+- [csi-catalogue](https://catalogue.csisrl.online): a reserved area for catalogues and product sheets.<br>
+  It also prepares the listings for WooCommerce, eBay and ManoMano.
+- [csi](https://www.csisrl.online): the company website.<br>
+  Who csi srl is, what it does and how to get in touch.
 
 **E-commerce**
 
-- [automazione & sicurezza](https://automazioni-sicurezza.com): an online store for automation and security products.
-- [aladino store](https://aladinostore.eu): an online store for branded products at fair prices.
+- [automazioni-sicurezza](https://automazioni-sicurezza.com): an online store for automation and security.<br>
+  Gates, alarms and video surveillance, for installers and homes.
+- [aladino-store](https://aladinostore.eu): an online store for branded products.<br>
+  Well-known brands at fair prices.
 
 **linea impianti srl**
 
-- [linea impianti](https://lineaimpiantisrl.com): the company website.
-- [rapportini](https://rapportini.lineaimpiantisrl.com): an internal web app to fill in, manage and export work reports, from the phone too.
-- [preventivi](https://preventivi.lineaimpiantisrl.com): an internal tool for clients, quotes and the price list, with PDF and Excel documents.
+- [linea-impianti-preventivi](https://preventivi.lineaimpiantisrl.com): an internal tool for quotes.<br>
+  It keeps clients and the price list together, and makes PDF and Excel documents.
+- [linea-impianti-rapportini](https://rapportini.lineaimpiantisrl.com): an internal app for work reports.<br>
+  The team fills them in on site, from the phone too, then exports them.
+- [linea-impianti](https://lineaimpiantisrl.com): the company website.<br>
+  Electrical systems, solar power, alarms and home automation in Pesaro.
 
 **Websites**
 
-- [vuesse infissi](https://vuesseinfissi.it): made-to-measure wood and wood-aluminium windows from Fermignano.
-- [pisaurum basket](https://www.pisaurumbasket.it): the website of Pesaro's Pisaurum basketball team.
+- [vuesse-infissi](https://vuesseinfissi.it): the website of a window maker from Fermignano.<br>
+  Made-to-measure windows in wood and wood-aluminium.
+- [pisaurum-basket](https://www.pisaurumbasket.it): the website of a basketball team.<br>
+  The home of Pisaurum, from Pesaro.
 
 **Companies and products**
 
-- [brop](https://brop.it): custom software, AI phone agents, chatbots and workflow automation for businesses.
-- [fiscobud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses, now in validation.
-- [bundyclock](https://bundyclock.it): time and attendance for small businesses, with one-tap clock-in, offline use and payroll-ready exports.
+- [bundyclock](https://bundyclock.it): time and attendance for small businesses.<br>
+  One tap to clock in, even offline, and exports ready for payroll.
+- [fiscobud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses.<br>
+  It is now in validation.
+- [brop](https://brop.it): custom software and AI for businesses.<br>
+  Phone agents, chatbots and automated workflows.
 
 **Apps**
 
-- [atmos](https://atmos.sebastianodruda.it): an immersive weather explorer for iPhone, iPad and desktop. A full-screen 3D globe with live forecasts, radar, wind and snow on the real terrain.
-- [pieno](https://pieno.sebastianodruda.it): fuel prices across Europe on a map, from official open data. Find the cheapest station nearby or along a route, see how fresh each price is and get an alert when it drops.
+- [pieno](https://pieno.sebastianodruda.it): fuel prices across Europe on a map, from official open data.<br>
+  Find the cheapest station nearby or along a route, and get an alert when a price drops.
+- [atmos](https://atmos.sebastianodruda.it): an immersive weather explorer for iPhone, iPad and desktop.<br>
+  A full-screen 3D globe with live forecasts, radar, wind and snow on the real terrain.
 
 **Personal and research**
 
-- [sebastianodruda.it](https://www.sebastianodruda.it): my portfolio, research and writing.
-- [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from.
-- [storyframe](https://xiao.sebastianodruda.it): an AI coach that helps a team frame an idea as a problem worth solving, then tell the story of one real time it happened.
-- [coval](https://coval.sebastianodruda.it): business software built for each small business. An AI conversation assembles the workspace from ready-made apps, and you keep shaping it by asking. A research project I work on with Daniel Planötscher.
-- [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table component for Open Data Hub data, with column formatters chosen by configuration or suggested by an LLM.
+- [coval](https://coval.sebastianodruda.it): business software built for each small business, in a conversation with an AI.<br>
+  It starts from ready-made apps and changes when you ask. Research with Daniel Planötscher.
+- [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data.<br>
+  Column formatters are chosen by configuration or suggested by an LLM.
+- [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea.<br>
+  It helps them frame a problem worth solving and tell one real time it happened.
+- [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes for children aged 6–10.<br>
+  They discover where their clothes come from.
+- [sebastiano-druda](https://www.sebastianodruda.it): my personal website.<br>
+  Portfolio, research and writing.
 
 **In staging**
 
-- [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies, covering sites, quotes, crews, work reports, costs and deadlines.
-- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for vehicles, covering services, parts, deadlines and refuelling (sign-in required).
-- [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser. Real roads from OpenStreetMap, 73 cars, any weather and time of day, and one link to race with friends.
-- [rotte segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map. Every right answer draws the next leg of your route and fills your atlas.
-- [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): write a letter on one of 24 typewriters, seal it and choose the day it can be opened. Encrypted in the browser, no account.
+- [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser, on real roads from OpenStreetMap.<br>
+  Choose among 73 cars, set the weather and race your friends with one link.
+- [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): letters written on one of 24 typewriters.<br>
+  Seal yours, choose the day it opens and send the link. Encrypted in the browser.
+- [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies.<br>
+  Sites, quotes, crews, work reports, costs and deadlines in one place.
+- [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map.<br>
+  Every right answer draws the next leg of your route and fills your atlas.
+- [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for vehicles (sign-in required).<br>
+  Services, parts, deadlines and refuelling.
 
 **Not online yet**
 
-- last tuesday: a pixel-art town game that teaches customer interviewing. You ask the townspeople about the last real time something happened, not about your idea.
+- last-tuesday: a pixel-art town game that teaches customer interviewing.<br>
+  You ask people about the last real time something happened, not about your idea.
 
 Most of the code behind these projects lives in private repositories.
 
