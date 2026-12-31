@@ -103,7 +103,7 @@ Most of the code behind these projects lives in private repositories.
 
 ## Toolbox
 
-- **Languages:** TypeScript · JavaScript · Python · Java · PHP · SQL
+- **Languages:** TypeScript · JavaScript · HTML · CSS · Python · Java · PHP · SQL · Bash
 - **Frontend:** Svelte & SvelteKit · Astro · React Native & Expo · Tailwind CSS · Three.js · MapLibre GL · Capacitor
 - **Backend and data:** Node.js · NestJS · Drizzle ORM · PostgreSQL & PostGIS · MySQL · SQLite · Supabase · Better Auth
 - **AI:** Claude API & Agent SDK · OpenAI Codex SDK · Ollama · Streamlit
