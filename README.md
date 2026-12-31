@@ -108,7 +108,7 @@ Most of the code behind these projects lives in private repositories.
 - **Backend and data:** Node.js · NestJS · Drizzle ORM · PostgreSQL & PostGIS · MySQL · SQLite · Supabase · Better Auth
 - **AI:** Claude API & Agent SDK · OpenAI Codex SDK · Ollama · Streamlit
 - **Testing and delivery:** Playwright · Vitest · Docker · GitHub Actions · Cloudflare Workers, D1 & R2 · Plesk
-- **Commerce:** WordPress & WooCommerce · eBay · ManoMano
+- **Commerce:** WordPress & WooCommerce · Amazon · eBay · ManoMano · Leroy Merlin · Cdiscount
 
 ## Education
 
