@@ -16,14 +16,14 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 ---
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/now_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/now_light.svg"><img src="assets/titles/now_dark.svg" alt="now"></picture>
+## Now
 
 - **Sales & Partnerships Manager** at [Brop.it](https://brop.it/): custom software, AI-powered workflows and system integrations for businesses.
 - **Co-Founder & Product Manager** at [FiscoBud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses.
 - **Web Developer & Digital Systems Specialist** at csi srl: B2B and B2C commerce platforms, marketplace integrations and Python automation.
 - **MSc in Software Engineering** at the Free University of Bozen-Bolzano.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/focus_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/focus_light.svg"><img src="assets/titles/focus_dark.svg" alt="focus"></picture>
+## What I work on
 
 | Area                       | Focus                                                             |
 | -------------------------- | ----------------------------------------------------------------- |
@@ -33,7 +33,7 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 | Digital systems & commerce | E-commerce, marketplaces, catalogue, stock and pricing automation |
 | Business & strategy        | Business development, partnerships and financial planning         |
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/research_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/research_light.svg"><img src="assets/titles/research_dark.svg" alt="research"></picture>
+## Research
 
 - **Supporting Problem Exploration in Early-Stage Innovation Projects through Human-AI Collaboration**
   EASE 2026 · ACM · Glasgow, United Kingdom
@@ -42,57 +42,55 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 - **How to Reach Problem-Solution Fit? AI-Powered Build-Measure-Learn Loops**
   Bachelor's thesis · Free University of Bozen-Bolzano
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/projects_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/projects_light.svg"><img src="assets/titles/projects_dark.svg" alt="projects"></picture>
+## Projects
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/csi-srl_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/csi-srl_light.svg"><img src="assets/titles/csi-srl_dark.svg" alt="csi srl"></picture>
+**Company: csi srl**
 
 - [csi-bastione-san-gallo](https://bastionesangallo.csisrl.online): a timelapse of the works at the Bastione Sangallo, recorded by two cameras and published month by month on its own.
 - [csi-catalogue](https://catalogue.csisrl.online): a reserved area for catalogues and product sheets, which also prepares the listings for WooCommerce, eBay and ManoMano.
 - [csi](https://www.csisrl.online): the website of csi srl, a B2B distributor of gate automation, video surveillance, intrusion and fire detection, with technical support for installers.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/linea-impianti-srl_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/linea-impianti-srl_light.svg"><img src="assets/titles/linea-impianti-srl_dark.svg" alt="linea impianti srl"></picture>
+**Company: linea impianti srl**
 
 - [linea-impianti-preventivi](https://preventivi.lineaimpiantisrl.com): an internal tool for quotes, which keeps clients and the price list together and makes PDF and Excel documents.
 - [linea-impianti-rapportini](https://rapportini.lineaimpiantisrl.com): an internal app for work reports, which the team fills in on site, from the phone too, then manages and exports.
 - [linea-impianti](https://lineaimpiantisrl.com): the website of linea impianti srl, from Pesaro: over 30 years of electrical systems, solar power, alarms, video surveillance and home automation.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/e-commerce_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/e-commerce_light.svg"><img src="assets/titles/e-commerce_dark.svg" alt="e-commerce"></picture>
+**E-commerce: online stores**
 
 - [automazioni-sicurezza](https://automazioni-sicurezza.com): an online store for automation and security: gate motors, remotes, alarms and video surveillance, shipped across Italy.
 - [aladino-store](https://aladinostore.eu): an online store with over 70,000 products for home, kitchen, garden, sport, technology and free time, with dedicated support.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/companies-products_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/companies-products_light.svg"><img src="assets/titles/companies-products_dark.svg" alt="companies &amp; products"></picture>
+**Products: software for businesses**
 
 - [bundyclock](https://bundyclock.it): time and attendance for small businesses: one tap to clock in, even offline, corrections that are approved and tracked, and exports ready for payroll.
 - [fiscobud](https://fiscobud.com): a SaaS platform for Italian freelancers and small businesses, which connects clients, quotes, work, payments and invoices. Now in validation, not yet on sale.
 - [brop](https://brop.it): custom software and AI for businesses: phone agents that answer calls, chatbots, automated workflows and system integrations, starting from a free consultation.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/websites_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/websites_light.svg"><img src="assets/titles/websites_dark.svg" alt="websites"></picture>
+**Websites: local clubs and companies**
 
 - [pisaurum-basket](https://www.pisaurumbasket.it): the website of Pisaurum, a basketball team from Pesaro.
 - [vuesse-infissi](https://vuesseinfissi.it): the website of a window maker from Fermignano, with over 60 years of made-to-measure windows, doors and shutters in wood and wood-aluminium.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/apps_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/apps_light.svg"><img src="assets/titles/apps_dark.svg" alt="apps"></picture>
+**Apps: weather and fuel prices**
 
 - [pieno](https://pieno.sebastianodruda.it): fuel prices across Europe on a map, from official open data. Find the cheapest station nearby or along a route, and get an alert when a price drops.
 - [atmos](https://atmos.sebastianodruda.it): an immersive weather explorer for iPhone, iPad and desktop: a full-screen 3D globe with live forecasts, radar, wind and snow on the real terrain.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/unibz-research_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/unibz-research_light.svg"><img src="assets/titles/unibz-research_dark.svg" alt="unibz research"></picture>
-
-With Daniel Planötscher, at the Free University of Bozen-Bolzano.
+**Research: unibz, with Daniel Planötscher**
 
 - [software-factory-core](https://github.com/SebastianoDruda/software-factory-core): kobble, an AI software factory for small product teams, which goes from an idea to a working prototype and a pull request.
 - [coval](https://coval.sebastianodruda.it): business software built for each small business in a conversation with an AI, starting from ready-made apps. You keep shaping it by asking.
 - [nido](https://github.com/SebastianoDruda/nido): AI colleagues for a small company, each with a name, a job and a small app of their own, set up in a conversation. An early prototype.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/personal-projects_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/personal-projects_light.svg"><img src="assets/titles/personal-projects_dark.svg" alt="personal projects"></picture>
+**Personal: studies and side projects**
 
 - [open-data-hub-project](https://github.com/SebastianoDruda/open-data-hub-project): a pluggable table for Open Data Hub data, with column formatters chosen by configuration or suggested by an LLM.
 - [sebastiano-druda](https://www.sebastianodruda.it): my personal website, with my portfolio, my research and what I write about the things I learn along the way.
 - [storyframe](https://xiao.sebastianodruda.it): an AI coach for teams with a new idea. It helps them frame a problem worth solving, then tell the story of one real time it happened.
 - [bügrü](https://bugru.sebastianodruda.it): comic stories and quizzes that teach children aged 6–10 where their clothes come from, who makes them and how to make them last. In three languages.
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/in-staging_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/in-staging_light.svg"><img src="assets/titles/in-staging_dark.svg" alt="in staging"></picture>
+**Staging: games and new apps**
 
 - [rotte-segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map, where every right answer draws the next leg of your route and fills your atlas.
 - [last-tuesday](https://last-tuesday-staging.kspgroup.workers.dev): a pixel-art town game that teaches customer interviewing. You ask people about the last real time something happened, not about your idea.
@@ -103,11 +101,11 @@ With Daniel Planötscher, at the Free University of Bozen-Bolzano.
 
 Most of the code behind these projects lives in private repositories.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/toolbox_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/toolbox_light.svg"><img src="assets/titles/toolbox_dark.svg" alt="toolbox"></picture>
+## Toolbox
 
 Python · TypeScript · JavaScript · Java · PHP · SvelteKit · Astro · React Native & Expo · WordPress & WooCommerce · PostgreSQL & PostGIS · MapLibre GL · MySQL · SQLite · Supabase · Docker · GitHub Actions · Cloudflare
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/education_dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/titles/education_light.svg"><img src="assets/titles/education_dark.svg" alt="education"></picture>
+## Education
 
 - **MSc in Software Engineering**, Free University of Bozen-Bolzano, 2026 – present
 - **BSc in Informatics and Management of Digital Business**, Free University of Bozen-Bolzano, 2021 – 2026
