@@ -89,6 +89,13 @@ I work where engineering, product thinking and entrepreneurship meet: turning co
 
 - [edilizia](https://edilizia-staging.kspgroup.workers.dev): management software for small construction companies, covering sites, quotes, crews, work reports, costs and deadlines.
 - [redlay](https://redlay-staging.kspgroup.workers.dev): a maintenance tracker for vehicles, covering services, parts, deadlines and refuelling (sign-in required).
+- [tornante](https://tornante-staging.kspgroup.workers.dev): a 3D rally game in the browser. Real roads from OpenStreetMap, 73 cars, any weather and time of day, and one link to race with friends.
+- [rotte segrete](https://rotte-segrete-staging.kspgroup.workers.dev): a geography game played on a real map. Every right answer draws the next leg of your route and fills your atlas.
+- [ticchettio](https://ticchettio-staging.kspgroup.workers.dev): write a letter on one of 24 typewriters, seal it and choose the day it can be opened. Encrypted in the browser, no account.
+
+**Not online yet**
+
+- last tuesday: a pixel-art town game that teaches customer interviewing. You ask the townspeople about the last real time something happened, not about your idea.
 
 Most of the code behind these projects lives in private repositories.
 
