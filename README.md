@@ -103,9 +103,15 @@ Most of the code behind these projects lives in private repositories.
 
 ## Toolbox
 
-Python · TypeScript · JavaScript · Java · PHP · SvelteKit · Astro · React Native & Expo · WordPress & WooCommerce · PostgreSQL & PostGIS · MapLibre GL · MySQL · SQLite · Supabase · Docker · GitHub Actions · Cloudflare
+- **Languages:** TypeScript · JavaScript · Python · Java · PHP · SQL
+- **Frontend:** Svelte & SvelteKit · Astro · React Native & Expo · Tailwind CSS · Three.js · MapLibre GL · Capacitor
+- **Backend and data:** Node.js · NestJS · Drizzle ORM · PostgreSQL & PostGIS · MySQL · SQLite · Supabase · Better Auth
+- **AI:** Claude API & Agent SDK · OpenAI Codex SDK · Ollama · Streamlit
+- **Testing and delivery:** Playwright · Vitest · Docker · GitHub Actions · Cloudflare Workers, D1 & R2 · Plesk
+- **Commerce:** WordPress & WooCommerce · eBay · ManoMano
 
 ## Education
 
 - **MSc in Software Engineering**, Free University of Bozen-Bolzano, 2026 – present
 - **BSc in Informatics and Management of Digital Business**, Free University of Bozen-Bolzano, 2021 – 2026
+- **Scientific High School Diploma, Applied Sciences**, Liceo Scientifico G. Marconi, Pesaro, 2016 – 2021
