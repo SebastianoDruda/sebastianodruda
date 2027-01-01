@@ -61,6 +61,7 @@ Summaries of all three are on [my website](https://www.sebastianodruda.it/resear
 
 - [csi-bastione-san-gallo](https://bastionesangallo.csisrl.online): a two-camera timelapse of the Bastione Sangallo works, updated by itself.
 - [csi-catalogue](https://catalogue.csisrl.online): catalogues and product sheets, ready to list on WooCommerce, eBay and ManoMano.
+- [csi-analytics](https://github.com/SebastianoDruda/csi-analytics): sales, traffic and ad spend of the CSI online shops, with hints to sell more.
 - [csi](https://www.csisrl.online): the website of a B2B distributor of gate automation, alarms and video surveillance.
 
 **Company: linea impianti srl**
